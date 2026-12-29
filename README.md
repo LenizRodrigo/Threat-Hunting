@@ -1,6 +1,6 @@
 # Threat-Hunting
 
-Threat Hunting coursework - Universidad Mayor, Chile.
+Threat Hunting - Universidad Mayor, Chile.
 
 Este repositorio documenta el proceso de caza de amenazas (Threat Hunting), desde la formulación de hipótesis hasta la validación de indicadores de compromiso, aplicando el ciclo de TH y herramientas de inteligencia de amenazas sobre distintos casos de estudio.
 
